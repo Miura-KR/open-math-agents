@@ -2,6 +2,9 @@ import OMAReductions.R_Erdos5_erdos_5_variants_merikoski_bounded_gaps_R1_H1_R3_H
 import Mathlib
 
 -- Proof of step Erdos5.erdos_5.variants.merikoski_bounded_gaps.R1.H1.R3.H1.R1.H1.R1.H1
+-- Adapted material (Apache-2.0, open-math-agents): proofs/Erdos445.erdos_445.variants.heath_brown.lean and
+-- proofs/Erdos1141.erdos_1141.variants.pollack_1_3.R1.H1.lean (Stepanov method), proofs/Erdos687.erdos_687.variants.fgkmt.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.lean (Landau–Page setup),
+-- proofs/Erdos32.erdos_32.variants.log_squared.lean (zero-free region for ζ). Comments were removed to fit the size limit.
 
 section
 section ExtBoundSection

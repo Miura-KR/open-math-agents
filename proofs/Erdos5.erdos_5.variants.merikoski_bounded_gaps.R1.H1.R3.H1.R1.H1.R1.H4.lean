@@ -3049,7 +3049,7 @@ theorem W5a_mellin (a b h : ℝ) (ha : 2 ≤ a) (hab : a < b) (hh : 0 < h) (hh1 
       2 * b ^ c / ‖(c : ℂ) + t * Complex.I‖ * Real.exp ((c ^ 2 - t ^ 2) * h ^ 2 / 2)) :=
   ⟨fun n hn => W5a_id a b h ha hab hh c hc n hn, fun t => W5a_bound a b h ha hab c hc t⟩
 
--- Adapted from open-math-agents proofs/fgkmt_PNTsmall.lean and proofs/Erdos32.erdos_32.variants.log_squared.lean (Apache-2.0).
+-- Adapted from open-math-agents proofs/Erdos687.erdos_687.variants.fgkmt.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.lean and proofs/Erdos32.erdos_32.variants.log_squared.lean (Apache-2.0).
 
 section
 open Complex Filter LSeries Metric Set Topology
