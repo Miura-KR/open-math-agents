@@ -1,7 +1,7 @@
 import OMAReductions.R_Erdos1095_erdos_1095_variants_lower_solved_R1
 import Mathlib
 
--- Reduction Erdos1095.erdos_1095.variants.lower_solved.R1.H2.R1 of step Erdos1095.erdos_1095.variants.lower_solved.R1.H2.
+-- Reduction Erdos1095.erdos_1095.variants.lower_solved.R1.H2.R2 of step Erdos1095.erdos_1095.variants.lower_solved.R1.H2.
 -- Each H becomes its own step once this file is accepted. Proving all of them closes the step.
 
 /-! The step asks for `≫ k^(3/4)` integers `u = w p` in `(k, k + k^(3/4)]` with `p ≤ k` prime and
@@ -13,7 +13,7 @@ formula and the zero count, is `H3`. -/
 
 open Filter Real Finset
 
-namespace OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R1
+namespace OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R2
 
 /-- Zero-free region beating every multiple of `log log t / log t` (Chudakov 1936; implied by
 Vinogradov–Korobov): for every `M`, nontrivial zeros `ρ = β + iγ` with `|γ|` large have
@@ -231,4 +231,4 @@ theorem main : H1 → H2 → H3 → OMA.R_Erdos1095_erdos_1095_variants_lower_so
   intro h1 h2 h3
   exact short_interval_multiples (h3 h1 h2)
 
-end OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R1
+end OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R2

@@ -1,4 +1,4 @@
-import OMAReductions.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R1
+import OMAReductions.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R2
 import Mathlib
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
@@ -6279,7 +6279,7 @@ section
 /-! The zero-density estimate for any finite set of zeros, from `pieceZD_proof` (`A = 18/5`)
 and the finiteness of the zeros of bounded height. -/
 
-theorem OMA.solution : OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R1.H2 := by
+theorem OMA.solution : OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R2.H2 := by
   obtain ⟨A, B, C, hA, h⟩ := OMA.E1095.H2.pieceZD_proof
   refine ⟨A, B, C, hA, fun T hT σ h1 h2 S hS => le_trans ?_ (h T hT σ h1 h2)⟩
   apply Finset.sum_le_sum_of_subset_of_nonneg

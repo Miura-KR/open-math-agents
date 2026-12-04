@@ -1,4 +1,4 @@
-import OMAReductions.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R1
+import OMAReductions.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R2
 import Mathlib
 
 section
@@ -10333,7 +10333,7 @@ end
 section
 /-! The zero-free region, from the Vinogradov-style region `MillsCore.bt.abg.ZFR` above. -/
 
-theorem OMA.solution : OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R1.H1 := by
+theorem OMA.solution : OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R2.H1 := by
   intro M
   obtain ⟨T0, h⟩ := (show MillsCore.bt.abg.ZFR from MillsCore.bt.aow.ao5) M
   exact ⟨T0, fun ρ hz h0 _ hT => h ρ hz h0 hT⟩

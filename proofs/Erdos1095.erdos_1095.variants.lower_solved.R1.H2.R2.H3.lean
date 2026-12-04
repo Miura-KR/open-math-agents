@@ -1,4 +1,4 @@
-import OMAReductions.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R1
+import OMAReductions.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R2
 import Mathlib
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
@@ -8329,7 +8329,7 @@ section
 /-! The assembly: smoothed explicit formula (`pieceEFw_of_local`), zero count (`pieceNT_proof`),
 and the two hypotheses give ψ in short intervals (`PsiSP_of_piecesW`), hence primes (`SP_of_PsiSP`). -/
 
-theorem OMA.solution : OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R1.H3 := by
+theorem OMA.solution : OMA.R_Erdos1095_erdos_1095_variants_lower_solved_R1_H2_R2.H3 := by
   intro hZFR hZD
   obtain ⟨A, B, C, hA, h⟩ := hZD
   refine OMA.E1095.H2.SP_of_PsiSP (OMA.E1095.H2.PsiSP_of_piecesW
